@@ -1,9 +1,209 @@
 fileFormatVersion: 2
 guid: c9ff998d776f1b94a813fe3430f3e997
 ModelImporter:
-  serializedVersion: 22200
+  serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Black Color
+    second: {fileID: 2100000, guid: 1fa21a8ab6c3a53438122e23acd168c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Closet handle
+    second: {fileID: 2100000, guid: f5830f3a74a00394ea9804e50525904f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Closet metal dark
+    second: {fileID: 2100000, guid: fa5db746efeb3924f8169a279d42017c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Closet metal door
+    second: {fileID: 2100000, guid: b4e2d2798e816cc4085f5d283c9d31f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: eaa46d81269421a43919bcd2c8a23339, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_006.004
+    second: {fileID: 2100000, guid: e9e19b1504173ba4fbdcaa23e33ef044, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_384.004
+    second: {fileID: 2100000, guid: 526fc1078a7c01e449139b69153fffd7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.153
+    second: {fileID: 2100000, guid: d89306bf01e8e5c4c9b559aba340b402, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.154
+    second: {fileID: 2100000, guid: e8665e4491d17794090044e016ec59e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.155
+    second: {fileID: 2100000, guid: 2dd172e34b062e041b4df6e373e314d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.156
+    second: {fileID: 2100000, guid: b56a1861c3f4d674cbb659804845bddf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.157
+    second: {fileID: 2100000, guid: d55508462315b314e95e78cc28c10844, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.158
+    second: {fileID: 2100000, guid: bbe925c782f6b594a95aa7a23962b26e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.159
+    second: {fileID: 2100000, guid: 27429fc3ae056d345b475fc4acefde77, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.160
+    second: {fileID: 2100000, guid: dc6c57e4780a0d64e9ae55b6def90bee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.161
+    second: {fileID: 2100000, guid: 6d5d2b812192bc54cafba27fb1d2b42d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.162
+    second: {fileID: 2100000, guid: c392417be9a15fb4b98f7fe7552d93f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.163
+    second: {fileID: 2100000, guid: 26d27266b5cd2b449968c3dab76bca79, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.164
+    second: {fileID: 2100000, guid: 1b8ee1b69cee4bc4ca39d539ca363dc6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.165
+    second: {fileID: 2100000, guid: adab08fba7f4cb847826ffb9fbae9711, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.166
+    second: {fileID: 2100000, guid: d984859e2231678469c4019b68d29957, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.167
+    second: {fileID: 2100000, guid: f9f736452b7c848469a21dfaca5fadb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.168
+    second: {fileID: 2100000, guid: 67de8c798be341443b2d658da15b68da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.169
+    second: {fileID: 2100000, guid: 225d14c14459bf64688795d9b295cbac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.170
+    second: {fileID: 2100000, guid: 41bff406fdec78a49a3cf75d90c3e2ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.171
+    second: {fileID: 2100000, guid: ae4bf2b6138c245419587f196116946a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.172
+    second: {fileID: 2100000, guid: 6171a0d3e2892bb42a864c1dfca4d344, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.173
+    second: {fileID: 2100000, guid: cddbeabecf84b1e4b98933aae0d353d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.174
+    second: {fileID: 2100000, guid: 4e56997a661e78543a585ebe82e57f60, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.175
+    second: {fileID: 2100000, guid: f5d558a261af67d4ea179a9880bb75cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.176
+    second: {fileID: 2100000, guid: 6597957b79a96604796f7af21d950465, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.177
+    second: {fileID: 2100000, guid: 29c310c644c41b24a8f82277f2ea632e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.178
+    second: {fileID: 2100000, guid: 3b933a78ae7cb3c49989387b9bd0253e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.179
+    second: {fileID: 2100000, guid: 310ac33192b5255499eaf5a7853c3d26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.180
+    second: {fileID: 2100000, guid: 76479167fd80d3d41a7abb452d4f6be8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.181
+    second: {fileID: 2100000, guid: 665dd72999ed296498d697b4ae12d905, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.182
+    second: {fileID: 2100000, guid: c15119270ef2ce64889703548bcfef19, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.183
+    second: {fileID: 2100000, guid: 90ebf37e8600bdb489772b6a186998ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.184
+    second: {fileID: 2100000, guid: b2f541801a0cea741a2f731753aa2fad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RandMat_Cube_8.185
+    second: {fileID: 2100000, guid: 9e903e8ce807e2b4c9bc3b64851af517, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -16,8 +216,6 @@ ModelImporter:
     optimizeGameObjects: 0
     removeConstantScaleCurves: 0
     motionNodeName: 
-    rigImportErrors: 
-    rigImportWarnings: 
     animationImportErrors: 
     animationImportWarnings: 
     animationRetargetingWarnings: 
@@ -58,6 +256,9 @@ ModelImporter:
     maxBonesPerVertex: 4
     minBoneWeight: 0.001
     optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
     meshOptimizationFlags: -1
     indexFormat: 0
     secondaryUVAngleDistortion: 8
